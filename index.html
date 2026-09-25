@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AccountDrac | AI Receipt &amp; Invoice Extraction</title>
-    <meta name="description" content="Upload a PDF receipt or invoice and get real OCR-extracted text plus a vendor/amount/date guess. $19 one-time for 100 extraction credits.">
+    <meta name="description" content="Upload a PDF receipt/invoice or a JPEG photo of one and get real OCR-extracted text plus a vendor/amount/date guess. $19 one-time for 100 extraction credits.">
     <style>
         :root {
             --bg: #0a0e12;
@@ -86,21 +86,21 @@
     <span class="mark">AccountDrac</span>
 </header>
 <main>
-    <h1>Turn a receipt PDF into clean, structured data</h1>
-    <p class="lede">Upload a PDF receipt or invoice. Real OCR (PDFium + tesseract) extracts the text, then a vendor/amount/date guess is pulled out automatically — no manual re-typing.</p>
+    <h1>Turn a receipt PDF or photo into clean, structured data</h1>
+    <p class="lede">Upload a PDF receipt/invoice, or a JPEG photo of one. Real OCR (PDFium/jpeg-js + tesseract) extracts the text, then a vendor/amount/date guess is pulled out automatically — no manual re-typing.</p>
     <a class="cta" href="/extract">Extract a receipt &rarr;</a>
 
     <div class="panel">
         <h2>What this actually does today</h2>
         <ul>
-            <li>Real text extraction from PDF receipts/invoices, not a mock — reuses WeylandAI's production OCR pipeline.</li>
+            <li>Real text extraction from PDF or JPEG receipts/invoices, not a mock — reuses WeylandAI's production OCR pipeline.</li>
             <li>Automatic vendor / amount / date guesses pulled from the extracted text.</li>
             <li>Your last 100 extracted receipts, searchable in one place.</li>
             <li><span class="price">$19 one-time</span> for 100 extraction credits — pay by card, verified through Stripe.</li>
         </ul>
     </div>
 
-    <p class="scope">Scope, stated honestly: PDF files only right now. Photographed or scanned paper receipts (JPG/PNG) aren't supported yet. This is a focused extraction tool, not a full bookkeeping or tax-filing product.</p>
+    <p class="scope">Scope, stated honestly: PDF files and JPEG photos of receipts are supported. PNG isn't supported yet. This is a focused extraction tool, not a full bookkeeping or tax-filing product.</p>
 </main>
 <footer>
     AccountDrac &middot; part of the MobCorp portfolio
